@@ -30,6 +30,12 @@
     .forms{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.forms .button{margin:0}.deadline{padding:16px 18px;border-radius:12px;background:#fff3cd;color:#5e4700!important;font-weight:900}.poster{max-width:760px;margin-left:auto!important;margin-right:auto!important}.season-message{text-align:center;background:linear-gradient(180deg,#fff,#f4faf6);border:2px dashed var(--gold)}.season-message h2{color:var(--pine)}
     .share-band{text-align:center;padding:38px;border-radius:24px;background:#9e2437;color:#fff}.share-band h2,.share-band p{color:#fff}.share-band .button{background:#fff;color:#111;border-color:#fff}
     @media(max-width:760px){.event-grid{grid-template-columns:minmax(0,1fr)}.event-card{width:100%;padding:22px 18px}.event-card.agm-card{grid-column:auto}.event-card h3{font-size:clamp(1.45rem,7vw,1.75rem);line-height:1.12}.event-card p{font-size:1rem;line-height:1.55}.event-card .date{font-size:.78rem;line-height:1.45;letter-spacing:.06em}.deadline{padding:14px;font-size:.95rem!important}.forms{display:grid;grid-template-columns:minmax(0,1fr);width:100%;gap:10px}.forms .button{width:100%;min-width:0;min-height:48px;height:auto;padding:12px 14px;text-align:center;white-space:normal;line-height:1.25;overflow-wrap:anywhere}.event-card .poster{width:100%;max-width:100%;height:auto}.newsletter-masthead{padding-top:122px}.lights{top:82px}.panel{border-radius:18px}}
+  
+    #agm-downloads .agm-download-list{display:grid;gap:12px;list-style:none;padding:0;margin:20px 0 0}
+    #agm-downloads .agm-download-link{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 14px;min-height:52px;padding:13px 16px;border:2px solid var(--gold);border-radius:12px;background:var(--pine);color:#fff;font-size:1rem;font-weight:750;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+    #agm-downloads .agm-download-link:hover,#agm-downloads .agm-download-link:active{background:var(--holly);text-decoration:underline}
+    #agm-downloads .agm-download-link:focus-visible{outline:3px solid var(--pine);outline-offset:3px}
+    #agm-downloads .agm-download-format{font-size:.875rem;font-weight:700;color:var(--gold)}
   </style>
 </head>
 <body>
@@ -50,11 +56,12 @@
     </section>
     <section class="panel" id="agm-downloads" aria-labelledby="agm-downloads-title">
       <h2 id="agm-downloads-title">AGM downloads</h2>
-      <ul>
-        <li><a href="assets/agm-2026/agm-booklet-2026.docx" download>AGM booklet (Word)</a></li>
-        <li><a href="assets/agm-2026/agm-presentation-2026.pptx" download>AGM presentation (PowerPoint)</a></li>
-        <li><a href="assets/agm-2026/communications-report-2026.docx" download>Club Communications Officer report (Word)</a></li>
-        <li><a href="assets/agm-2026/juvenile-report-2026.pdf" download>Juvenile report (PDF)</a></li>
+      <p>Tap a button below to download the document.</p>
+      <ul class="agm-download-list" role="list">
+        <li><a class="agm-download-link" href="assets/agm-2026/agm-booklet-2026.docx" download><span>Download AGM booklet</span><span class="agm-download-format">Word</span></a></li>
+        <li><a class="agm-download-link" href="assets/agm-2026/agm-presentation-2026.pptx" download><span>Download AGM presentation</span><span class="agm-download-format">PowerPoint</span></a></li>
+        <li><a class="agm-download-link" href="assets/agm-2026/communications-report-2026.docx" download><span>Download club Communications Officer report</span><span class="agm-download-format">Word</span></a></li>
+        <li><a class="agm-download-link" href="assets/agm-2026/juvenile-report-2026.pdf" download><span>Download juvenile report</span><span class="agm-download-format">PDF</span></a></li>
       </ul>
     </section>
 
